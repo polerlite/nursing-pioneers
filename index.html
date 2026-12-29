@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nursing Pioneers | رواد التمريض</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ font-family:Tahoma,Arial,sans-serif;
+ background:#f5f8fc;color:#193047;
+ line-height:1.8;
+}
+header{
+ background:#fff;padding:18px 7%;
+ display:flex;justify-content:space-between;
+ align-items:center;flex-wrap:wrap;gap:15px;
+ box-shadow:0 2px 12px #0000000b;
+}
+.logo{font-size:23px;font-weight:bold;color:#087e8b}
+.logo span{color:#183b56}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;color:#354b60;font-size:14px}
+nav a:hover{color:#087e8b}
+.hero{
+ padding:85px 8%;text-align:center;
+ background:linear-gradient(135deg,#073b4c,#087e8b);
+ color:white;
+}
+.hero h1{font-size:42px;margin-bottom:15px}
+.hero p{max-width:650px;margin:0 auto 25px;color:#e3f6f7}
+.btn{
+ display:inline-block;background:#fff;color:#087e8b;
+ padding:11px 25px;border-radius:9px;
+ text-decoration:none;font-weight:bold;
+}
+.container{width:88%;max-width:1100px;margin:auto}
+section{padding:60px 0}
+.section-title{text-align:center;margin-bottom:30px}
+.section-title h2{font-size:28px;color:#073b4c}
+.section-title p{color:#718096}
+.cards{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;
+}
+.card{
+ background:white;padding:25px;border-radius:14px;
+ box-shadow:0 4px 18px #00000008;
+ border:1px solid #e9eff5;
+ transition:.2s;
+}
+.card:hover{transform:translateY(-5px)}
+.card .icon{font-size:32px}
+.card h3{margin:10px 0;color:#087e8b}
+.card p{color:#66788a;font-size:14px}
+.search{
+ display:block;width:100%;max-width:500px;
+ margin:0 auto 25px;padding:14px;
+ border:1px solid #d8e2eb;border-radius:9px;
+ font-size:15px;
+}
+.about{
+ background:#eaf5f6;border-radius:15px;
+ padding:35px;text-align:center;
+}
+.about p{max-width:750px;margin:12px auto;color:#526777}
+footer{
+ background:#073b4c;color:white;
+ padding:30px 7%;text-align:center;
+}
+footer p{font-size:13px;color:#c5dce2}
+@media(max-width:600px){
+ .hero h1{font-size:29px}
+ header{justify-content:center}
+ nav{justify-content:center;gap:13px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">Nursing <span>Pioneers</span> 🩺</div>
+ <nav>
+  <a href="#home">الرئيسية</a>
+  <a href="#fields">الأقسام</a>
+  <a href="#articles">المقالات</a>
+  <a href="#about">من نحن</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <h1>مرحباً بك في Nursing Pioneers</h1>
+ <p>
+  رحلتك نحو المعرفة والتميز في عالم التمريض تبدأ من هنا.
+  اكتشف مصادر تعليمية ومعلومات تساعدك على تطوير مهاراتك.
+ </p>
+ <a href="#fields" class="btn">اكتشف الأقسام</a>
+</section>
+
+<section id="fields">
+ <div class="container">
+  <div class="section-title">
+   <h2>أقسامنا التعليمية</h2>
+   <p>مساحات مختلفة للتعلم واكتساب المعرفة</p>
+  </div>
+  <div class="cards">
+   <div class="card">
+    <div class="icon">🩺</div>
+    <h3>أساسيات التمريض</h3>
+    <p>مفاهيم ومبادئ أساسية لطلاب التمريض والمبتدئين.</p>
+   </div>
+   <div class="card">
+    <div class="icon">🫀</div>
+    <h3>التشريح ووظائف الأعضاء</h3>
+    <p>تعرف على جسم الإنسان وأجهزته ووظائفها.</p>
+   </div>
+   <div class="card">
+    <div class="icon">💊</div>
+    <h3>علم الأدوية</h3>
+    <p>معلومات تعليمية عن مجموعات الأدوية ومفاهيمها.</p>
+   </div>
+   <div class="card">
+    <div class="icon">📚</div>
+    <h3>المصادر التعليمية</h3>
+    <p>مساحة لتنظيم المراجع والكتب والمصادر المفيدة.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="articles">
+ <div class="container">
+  <div class="section-title">
+   <h2>المكتبة التعليمية</h2>
+   <p>ابحث عن الموضوع الذي تريد تعلمه</p>
+  </div>
+  <input class="search" id="search"
+   placeholder="ابحث عن موضوع..." oninput="searchCards()">
+
+  <div class="cards" id="articleCards">
+   <div class="card">
+    <div class="icon">📖</div>
+    <h3>مقدمة في التمريض</h3>
+    <p>تعرف على مفهوم التمريض وأهميته ودوره في الرعاية الصحية.</p>
+   </div>
+   <div class="card">
+    <div class="icon">🧼</div>
+    <h3>مكافحة العدوى</h3>
+    <p>مقدمة تعليمية عن مبادئ الوقاية ومكافحة العدوى.</p>
+   </div>
+   <div class="card">
+    <div class="icon">❤️</div>
+    <h3>سلامة المريض</h3>
+    <p>تعرف على أهمية سلامة المرضى وجودة الرعاية الصحية.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="container">
+  <div class="about">
+   <h2>من نحن؟</h2>
+   <p>
+    Nursing Pioneers منصة تعليمية تهدف إلى مشاركة المعرفة
+    وتوفير محتوى مبسط يساعد طلاب التمريض والمهتمين بالمجال
+    على التعلم والتطور المستمر.
+   </p>
+   <p>نتعلم اليوم لنصنع فرقاً في الغد.</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <h3>Nursing Pioneers 🩺</h3>
+ <p>منصة تعليمية للمعرفة والتميز في التمريض</p>
+ <p>© 2026 Nursing Pioneers - All Rights Reserved</p>
+ <p>المحتوى تعليمي ولا يغني عن التدريب والإشراف الطبي المتخصص.</p>
+</footer>
+
+<script>
+function searchCards(){
+ const query=document.getElementById("search").value.toLowerCase();
+ document.querySelectorAll("#articleCards .card").forEach(card=>{
+  card.style.display=card.innerText.toLowerCase().includes(query)
+   ? "block":"none";
+ });
+}
+</script>
+
+</body>
+</html>
